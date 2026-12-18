@@ -1,0 +1,66 @@
+{
+  "date": "20261218",
+  "total_races": 5,
+  "hits": 1,
+  "total_bet": 3700,
+  "total_payout": 6840,
+  "roi": 184.86486486486487,
+  "look_count": 0,
+  "results": [
+    {
+      "venue": "芦屋",
+      "race_no": 6,
+      "actual": "1-2-5",
+      "kimarite": "逃げ",
+      "payout_odds": 3420,
+      "hit": true,
+      "bet_amount": 800,
+      "win_amount": 6840,
+      "race_type": "本命崩れ"
+    },
+    {
+      "venue": "江戸川",
+      "race_no": 2,
+      "actual": "2-3-6",
+      "kimarite": "まくり",
+      "payout_odds": 3710,
+      "hit": false,
+      "bet_amount": 700,
+      "win_amount": 0,
+      "race_type": "本命崩れ"
+    },
+    {
+      "venue": "江戸川",
+      "race_no": 3,
+      "actual": "2-1-5",
+      "kimarite": "まくり",
+      "payout_odds": 10420,
+      "hit": false,
+      "bet_amount": 700,
+      "win_amount": 0,
+      "race_type": "本命崩れ"
+    },
+    {
+      "venue": "江戸川",
+      "race_no": 5,
+      "actual": "1-6-2",
+      "kimarite": "逃げ",
+      "payout_odds": 8670,
+      "hit": false,
+      "bet_amount": 800,
+      "win_amount": 0,
+      "race_type": "本命崩れ"
+    },
+    {
+      "venue": "児島",
+      "race_no": 6,
+      "actual": "0-0-0",
+      "kimarite": "",
+      "payout_odds": 0,
+      "hit": false,
+      "bet_amount": 700,
+      "win_amount": 0,
+      "race_type": "混戦"
+    }
+  ]
+}
