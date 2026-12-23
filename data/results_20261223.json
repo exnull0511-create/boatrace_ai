@@ -1,10 +1,10 @@
 {
   "date": "20261223",
   "total_races": 4,
-  "hits": 1,
+  "hits": 2,
   "total_bet": 2900,
-  "total_payout": 2380,
-  "roi": 82.06896551724138,
+  "total_payout": 4100,
+  "roi": 141.3793103448276,
   "look_count": 0,
   "results": [
     {
@@ -43,12 +43,12 @@
     {
       "venue": "津",
       "race_no": 7,
-      "actual": "0-0-0",
-      "kimarite": "",
-      "payout_odds": 0,
-      "hit": false,
+      "actual": "1-4-5",
+      "kimarite": "逃げ",
+      "payout_odds": 860,
+      "hit": true,
       "bet_amount": 700,
-      "win_amount": 0,
+      "win_amount": 1720,
       "race_type": "本命崩れ"
     }
   ]
