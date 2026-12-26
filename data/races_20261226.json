@@ -1,0 +1,552 @@
+[
+ {
+  "place_no": 3,
+  "venue": "江戸川",
+  "race_no": 3,
+  "deadline": "11:51",
+  "race_type": "本命崩れ",
+  "is_look": false,
+  "look_reason": "",
+  "score_gap": 0.294,
+  "tenkai_max": 0.42,
+  "agreement": -0.017,
+  "bets": [
+   {
+    "combo": "1-2-4",
+    "odds": 32.6,
+    "prob": 0.034780336782301455,
+    "ev": 1.1338,
+    "amount": 200
+   },
+   {
+    "combo": "2-1-4",
+    "odds": 19.5,
+    "prob": 0.033523511852742126,
+    "ev": 0.6537,
+    "amount": 200
+   },
+   {
+    "combo": "1-2-3",
+    "odds": 37.4,
+    "prob": 0.02690108464082742,
+    "ev": 1.0061,
+    "amount": 100
+   },
+   {
+    "combo": "2-1-3",
+    "odds": 24.6,
+    "prob": 0.025928984973696487,
+    "ev": 0.6379,
+    "amount": 100
+   },
+   {
+    "combo": "1-4-2",
+    "odds": 46.3,
+    "prob": 0.024164844876509262,
+    "ev": 1.1188,
+    "amount": 100
+   }
+  ],
+  "top5_prob": [
+   {
+    "combo": "1-6-4",
+    "prob": 0.00829
+   },
+   {
+    "combo": "3-6-4",
+    "prob": 0.00669
+   },
+   {
+    "combo": "4-6-1",
+    "prob": 0.00784
+   },
+   {
+    "combo": "6-1-4",
+    "prob": 0.00306
+   },
+   {
+    "combo": "1-6-3",
+    "prob": 0.00641
+   }
+  ],
+  "racers": [
+   {
+    "waku": 1,
+    "name": "高井駿弥",
+    "grade": "B1",
+    "score": 1.77
+   },
+   {
+    "waku": 2,
+    "name": "丸岡正典",
+    "grade": "A2",
+    "score": 3.072
+   },
+   {
+    "waku": 3,
+    "name": "近藤雄一郎",
+    "grade": "B1",
+    "score": 2.396
+   },
+   {
+    "waku": 4,
+    "name": "廣瀬将亨",
+    "grade": "A2",
+    "score": 3.366
+   },
+   {
+    "waku": 5,
+    "name": "近藤友宝",
+    "grade": "B1",
+    "score": 1.421
+   },
+   {
+    "waku": 6,
+    "name": "米本圭佑",
+    "grade": "B2",
+    "score": 1.101
+   }
+  ],
+  "timestamp": "2026-12-26T11:44:06.665233"
+ },
+ {
+  "place_no": 10,
+  "venue": "三国",
+  "race_no": 8,
+  "deadline": "12:06",
+  "race_type": "本命崩れ",
+  "is_look": false,
+  "look_reason": "",
+  "score_gap": 1.013,
+  "tenkai_max": 0.423,
+  "agreement": -0.068,
+  "bets": [
+   {
+    "combo": "2-1-3",
+    "odds": 0,
+    "prob": 0.03233110827139827,
+    "ev": 0,
+    "amount": 200
+   },
+   {
+    "combo": "1-2-3",
+    "odds": 0,
+    "prob": 0.029653084834849904,
+    "ev": 0,
+    "amount": 200
+   },
+   {
+    "combo": "2-1-4",
+    "odds": 0,
+    "prob": 0.02880070183743086,
+    "ev": 0,
+    "amount": 100
+   },
+   {
+    "combo": "2-1-5",
+    "odds": 0,
+    "prob": 0.028776524986524533,
+    "ev": 0,
+    "amount": 100
+   },
+   {
+    "combo": "1-2-4",
+    "odds": 0,
+    "prob": 0.02641510608666862,
+    "ev": 0,
+    "amount": 100
+   }
+  ],
+  "top5_prob": [
+   {
+    "combo": "2-1-3",
+    "prob": 0.03233
+   },
+   {
+    "combo": "1-2-3",
+    "prob": 0.02965
+   },
+   {
+    "combo": "2-1-4",
+    "prob": 0.0288
+   },
+   {
+    "combo": "2-1-5",
+    "prob": 0.02878
+   },
+   {
+    "combo": "1-2-4",
+    "prob": 0.02642
+   }
+  ],
+  "racers": [
+   {
+    "waku": 1,
+    "name": "沼田七華",
+    "grade": "B2",
+    "score": 0.919
+   },
+   {
+    "waku": 2,
+    "name": "國分将太郎",
+    "grade": "B1",
+    "score": 3.113
+   },
+   {
+    "waku": 3,
+    "name": "三浦洋次朗",
+    "grade": "A2",
+    "score": 2.101
+   },
+   {
+    "waku": 4,
+    "name": "市川哲也",
+    "grade": "A1",
+    "score": 1.829
+   },
+   {
+    "waku": 5,
+    "name": "宮崎安奈",
+    "grade": "B1",
+    "score": 1.946
+   },
+   {
+    "waku": 6,
+    "name": "沼田大都",
+    "grade": "B1",
+    "score": 1.097
+   }
+  ],
+  "timestamp": "2026-12-26T11:59:06.599333"
+ },
+ {
+  "place_no": 3,
+  "venue": "江戸川",
+  "race_no": 4,
+  "deadline": "12:17",
+  "race_type": "本命崩れ",
+  "is_look": false,
+  "look_reason": "",
+  "score_gap": 0.065,
+  "tenkai_max": 0.383,
+  "agreement": -0.325,
+  "bets": [
+   {
+    "combo": "1-2-4",
+    "odds": 66.5,
+    "prob": 0.023423359023318185,
+    "ev": 1.5577,
+    "amount": 200
+   },
+   {
+    "combo": "1-2-3",
+    "odds": 65.9,
+    "prob": 0.02098166976508922,
+    "ev": 1.3827,
+    "amount": 200
+   },
+   {
+    "combo": "2-1-4",
+    "odds": 62.7,
+    "prob": 0.020027219815000386,
+    "ev": 1.2557,
+    "amount": 100
+   },
+   {
+    "combo": "1-2-6",
+    "odds": 62.6,
+    "prob": 0.019888787134398223,
+    "ev": 1.245,
+    "amount": 100
+   },
+   {
+    "combo": "1-2-5",
+    "odds": 125.7,
+    "prob": 0.019623426208062254,
+    "ev": 2.4667,
+    "amount": 100
+   }
+  ],
+  "top5_prob": [
+   {
+    "combo": "1-5-3",
+    "prob": 0.01061
+   },
+   {
+    "combo": "1-2-5",
+    "prob": 0.01962
+   },
+   {
+    "combo": "2-1-5",
+    "prob": 0.01678
+   },
+   {
+    "combo": "1-3-5",
+    "prob": 0.01448
+   },
+   {
+    "combo": "1-5-2",
+    "prob": 0.01242
+   }
+  ],
+  "racers": [
+   {
+    "waku": 1,
+    "name": "浅井翼",
+    "grade": "B2",
+    "score": 1.825
+   },
+   {
+    "waku": 2,
+    "name": "土屋太朗",
+    "grade": "B1",
+    "score": 2.621
+   },
+   {
+    "waku": 3,
+    "name": "佐藤永梧",
+    "grade": "B1",
+    "score": 2.205
+   },
+   {
+    "waku": 4,
+    "name": "野間大樹",
+    "grade": "A2",
+    "score": 2.686
+   },
+   {
+    "waku": 5,
+    "name": "杉村賢也",
+    "grade": "B1",
+    "score": 2.215
+   },
+   {
+    "waku": 6,
+    "name": "外崎悟",
+    "grade": "A1",
+    "score": 2.386
+   }
+  ],
+  "timestamp": "2026-12-26T12:10:07.102562"
+ },
+ {
+  "place_no": 18,
+  "venue": "徳山",
+  "race_no": 10,
+  "deadline": "13:04",
+  "race_type": "本命崩れ",
+  "is_look": false,
+  "look_reason": "",
+  "score_gap": 0.001,
+  "tenkai_max": 0.469,
+  "agreement": 0.009,
+  "bets": [
+   {
+    "combo": "1-3-6",
+    "odds": 27.1,
+    "prob": 0.03076112879953232,
+    "ev": 0.8336,
+    "amount": 200
+   },
+   {
+    "combo": "1-3-5",
+    "odds": 8.8,
+    "prob": 0.0284992621038721,
+    "ev": 0.2508,
+    "amount": 200
+   },
+   {
+    "combo": "1-2-3",
+    "odds": 27.0,
+    "prob": 0.02681026762624882,
+    "ev": 0.7239,
+    "amount": 100
+   },
+   {
+    "combo": "1-3-2",
+    "odds": 23.3,
+    "prob": 0.025673135342964375,
+    "ev": 0.5982,
+    "amount": 100
+   },
+   {
+    "combo": "1-2-6",
+    "odds": 85.7,
+    "prob": 0.02407248431715584,
+    "ev": 2.063,
+    "amount": 100
+   }
+  ],
+  "top5_prob": [
+   {
+    "combo": "4-6-1",
+    "prob": 0.00906
+   },
+   {
+    "combo": "4-6-3",
+    "prob": 0.00907
+   },
+   {
+    "combo": "4-6-2",
+    "prob": 0.0068
+   },
+   {
+    "combo": "4-6-5",
+    "prob": 0.00755
+   },
+   {
+    "combo": "6-1-4",
+    "prob": 0.00514
+   }
+  ],
+  "racers": [
+   {
+    "waku": 1,
+    "name": "松下誉士",
+    "grade": "B1",
+    "score": 2.271
+   },
+   {
+    "waku": 2,
+    "name": "吉田祐貴",
+    "grade": "B1",
+    "score": 1.419
+   },
+   {
+    "waku": 3,
+    "name": "吉島祥之",
+    "grade": "A2",
+    "score": 2.49
+   },
+   {
+    "waku": 4,
+    "name": "赤澤文香",
+    "grade": "B1",
+    "score": 1.343
+   },
+   {
+    "waku": 5,
+    "name": "白水勝也",
+    "grade": "A1",
+    "score": 2.109
+   },
+   {
+    "waku": 6,
+    "name": "金田智博",
+    "grade": "A2",
+    "score": 2.49
+   }
+  ],
+  "timestamp": "2026-12-26T12:57:06.695769"
+ },
+ {
+  "place_no": 4,
+  "venue": "平和島",
+  "race_no": 6,
+  "deadline": "13:07",
+  "race_type": "本命崩れ",
+  "is_look": false,
+  "look_reason": "",
+  "score_gap": 0.429,
+  "tenkai_max": 0.39,
+  "agreement": 0.153,
+  "bets": [
+   {
+    "combo": "1-2-4",
+    "odds": 25.6,
+    "prob": 0.028954311354472732,
+    "ev": 0.7412,
+    "amount": 200
+   },
+   {
+    "combo": "1-3-4",
+    "odds": 50.8,
+    "prob": 0.027091604547216534,
+    "ev": 1.3763,
+    "amount": 200
+   },
+   {
+    "combo": "1-2-3",
+    "odds": 41.7,
+    "prob": 0.026343306817784247,
+    "ev": 1.0985,
+    "amount": 200
+   },
+   {
+    "combo": "1-3-2",
+    "odds": 43.4,
+    "prob": 0.02386914236859421,
+    "ev": 1.0359,
+    "amount": 100
+   },
+   {
+    "combo": "2-1-4",
+    "odds": 21.2,
+    "prob": 0.02203404172238595,
+    "ev": 0.4671,
+    "amount": 100
+   }
+  ],
+  "top5_prob": [
+   {
+    "combo": "1-5-4",
+    "prob": 0.01027
+   },
+   {
+    "combo": "1-5-3",
+    "prob": 0.00935
+   },
+   {
+    "combo": "1-2-5",
+    "prob": 0.01469
+   },
+   {
+    "combo": "1-4-5",
+    "prob": 0.01187
+   },
+   {
+    "combo": "3-6-1",
+    "prob": 0.00919
+   }
+  ],
+  "racers": [
+   {
+    "waku": 1,
+    "name": "市川健太",
+    "grade": "B1",
+    "score": 2.232
+   },
+   {
+    "waku": 2,
+    "name": "浅見昌克",
+    "grade": "A2",
+    "score": 2.27
+   },
+   {
+    "waku": 3,
+    "name": "今坂晃広",
+    "grade": "B1",
+    "score": 2.486
+   },
+   {
+    "waku": 4,
+    "name": "山下大輝",
+    "grade": "A1",
+    "score": 2.914
+   },
+   {
+    "waku": 5,
+    "name": "堀井涼平",
+    "grade": "B2",
+    "score": 0.773
+   },
+   {
+    "waku": 6,
+    "name": "大谷健太",
+    "grade": "B1",
+    "score": 1.869
+   }
+  ],
+  "timestamp": "2026-12-26T13:00:06.971263"
+ }
+]
