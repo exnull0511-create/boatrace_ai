@@ -1,0 +1,66 @@
+{
+  "date": "20270102",
+  "total_races": 5,
+  "hits": 1,
+  "total_bet": 3800,
+  "total_payout": 2980,
+  "roi": 78.42105263157895,
+  "look_count": 0,
+  "results": [
+    {
+      "venue": "児島",
+      "race_no": 4,
+      "actual": "6-4-1",
+      "kimarite": "抜き",
+      "payout_odds": 10690,
+      "hit": false,
+      "bet_amount": 800,
+      "win_amount": 0,
+      "race_type": "本命崩れ"
+    },
+    {
+      "venue": "江戸川",
+      "race_no": 5,
+      "actual": "1-4-3",
+      "kimarite": "逃げ",
+      "payout_odds": 2980,
+      "hit": true,
+      "bet_amount": 700,
+      "win_amount": 2980,
+      "race_type": "本命崩れ"
+    },
+    {
+      "venue": "鳴門",
+      "race_no": 9,
+      "actual": "0-0-0",
+      "kimarite": "",
+      "payout_odds": 0,
+      "hit": false,
+      "bet_amount": 700,
+      "win_amount": 0,
+      "race_type": "本命崩れ"
+    },
+    {
+      "venue": "住之江",
+      "race_no": 4,
+      "actual": "0-0-0",
+      "kimarite": "",
+      "payout_odds": 0,
+      "hit": false,
+      "bet_amount": 900,
+      "win_amount": 0,
+      "race_type": "本命崩れ"
+    },
+    {
+      "venue": "江戸川",
+      "race_no": 6,
+      "actual": "0-0-0",
+      "kimarite": "",
+      "payout_odds": 0,
+      "hit": false,
+      "bet_amount": 700,
+      "win_amount": 0,
+      "race_type": "本命崩れ"
+    }
+  ]
+}
